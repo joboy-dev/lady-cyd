@@ -18,7 +18,8 @@ export async function fetchSubstackPosts(limit = 12): Promise<SubstackPost[]> {
     );
     if (!res.ok) return [];
 
-    const data = await res.json() as any[];
+    const json = await res.json();
+    const data: any[] = Array.isArray(json) ? json : (json.posts ?? []);
 
     return data
       .filter((p) => p.type === 'newsletter' || p.type === 'post' || !p.type)

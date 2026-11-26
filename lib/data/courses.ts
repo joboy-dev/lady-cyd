@@ -42,17 +42,18 @@ export const courses: Course[] = [
       "https://files.selar.co/product-images/2026/products/CYD/the-alignment-governance--selar.com-695f1c331c16e.png",
     selarUrl: "https://selar.com/thealignmentgovernanceframework",
   },
-  {
-    id: "fruit-of-the-spirit",
-    title: "The Fruit of the Spirit in Me",
-    price: "₦6,000",
-    free: false,
-    description:
-      "Explores the nine spiritual fruits — Love, Joy, Peace, Patience, Kindness, Goodness, Faithfulness, Gentleness, and Self-control — as practical, cultivable qualities that reflect God's love and grace to those around us.",
-    image:
-      "https://files.selar.co/product-images/2024/products/CYD/the-fruit-of-the-spirit-i-selar.co-666791c9d1115.png",
-    selarUrl: "https://selar.com/Fruitofthespiritforkids",
-  },
+  // Hidden: this is a kids' course, not for the main courses page. Uncomment to restore.
+  // {
+  //   id: "fruit-of-the-spirit",
+  //   title: "The Fruit of the Spirit in Me",
+  //   price: "₦6,000",
+  //   free: false,
+  //   description:
+  //     "Explores the nine spiritual fruits — Love, Joy, Peace, Patience, Kindness, Goodness, Faithfulness, Gentleness, and Self-control — as practical, cultivable qualities that reflect God's love and grace to those around us.",
+  //   image:
+  //     "https://files.selar.co/product-images/2024/products/CYD/the-fruit-of-the-spirit-i-selar.co-666791c9d1115.png",
+  //   selarUrl: "https://selar.com/Fruitofthespiritforkids",
+  // },
   {
     id: "eternal-encounters",
     title: "Eternal Encounters",

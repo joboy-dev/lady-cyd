@@ -32,21 +32,31 @@ const roleTitles = [
 ];
 
 const certifications = [
+  { title: "Trauma-Informed Coaching Certification" },
   {
-    title: "Trauma-Informed Coaching Certification",
-    detail: "A formal certification equipping Lady Cyd to work with high-capacity leaders navigating complex emotional experiences, identity wounds, and unresolved personal and generational trauma — with trauma-informed awareness and structured, evidence-informed care.",
+    title: "Root-Cause Therapy Training",
+    detail: "Tracking and Releasing Trauma from Session to Session (2 CPD Credits)",
+  },
+];
+
+const leadershipFormation = [
+  {
+    title: "Advanced Formation & Leadership Studies",
+    institution: "Mathetheuo Institute | Under the leadership of Dr. Dele Osunmakinde",
+    detail:
+      "Trained and certified through a rigorous leadership and Kingdom character formation programme designed to develop leaders of depth, integrity, character and sustained influence.",
   },
   {
     title: "Advanced Leadership Formation Programme",
-    detail: "Trained · Under the Mentorship of Debola Deji-Kurunmi — transformational coach, bestselling author, and one of Africa's most respected leadership development architects. This programme developed her capacity for structured leadership thinking, high-capacity women's development, and the systematic formation of visionary leaders.",
+    institution: "Under the coaching and mentorship of Debola Deji-Kurunmi (DDK)",
+    detail:
+      "Undertaken through Debola Deji-Kurunmi's annual Visioning Masterclass programme, this leadership development experience strengthened Lady Cyd's capacity for structured leadership thinking, high-capacity women's development and the intentional formation of visionary leaders.",
   },
   {
-    title: "Advanced Formation & Leadership Studies",
-    detail: "Mathetheuo Institute · Under Dr. Dele Osunmakinde — a rigorous formation programme designed to develop leaders of depth, character, and sustained influence.",
-  },
-  {
-    title: "Advanced Formation & Leadership Studies",
-    detail: "Immerse Coaching Company — advanced training in formation and leadership development, equipping her for structured, high-capacity coaching practice.",
+    title: "Advanced Formation & Leadership Training",
+    institution: "IMMERSE Coaching Company",
+    detail:
+      "Advanced training in leadership development and human formation, strengthening her capacity for structured coaching practice, leadership development and transformational work.",
   },
 ];
 
@@ -195,22 +205,25 @@ export default function AboutPage() {
       <section className="section-padding bg-secondary">
         <AnimateOnScroll animation="up" className="max-w-3xl mx-auto flex flex-col gap-8">
           <div className="flex flex-col gap-3 text-center">
-            <SectionBreadcrumb title="Professional Formation &amp; Recognition" />
+            <SectionBreadcrumb title="Certified Root-Cause Therapy Training" />
             <h2
               className="font-cormorant font-light text-3xl sm:text-4xl leading-tight"
               style={{ color: "var(--foreground)" }}
             >
-              Professional Formation &amp; Recognition
+              Professional Training &amp; Leadership Formation
             </h2>
           </div>
 
           <OrnamentalDivider theme="dark" />
 
           <p className="font-sans text-muted-foreground leading-[1.9] text-[17px] text-center">
-            Lady Cyd Alex-Emenike is a Trauma-Informed Coach, Soul Restoration Coach, Family
-            Restoration Strategist and Visionary Leadership Mentor whose work integrates
-            trauma-informed practice, identity formation, family systems thinking and
-            faith-aligned transformation.
+            Lady Cyd Alex-Emenike is a Family Systems Strategist, Trauma-Informed, Root-Cause and
+            Generational Legacy Coach, Speaker, Author and Founder of GRIT &amp; GRACEFUL Coaching
+            Company.
+          </p>
+          <p className="font-sans text-muted-foreground leading-[1.9] text-[17px] text-center">
+            Her professional development spans trauma-informed coaching, root-cause analysis,
+            family systems, leadership development and human formation.
           </p>
 
           <div className="grid sm:grid-cols-3 gap-6 pt-2">
@@ -398,7 +411,7 @@ export default function AboutPage() {
       ══════════════════════════════════════════════════ */}
       <section className="section-padding bg-background">
         <AnimateOnScroll animation="scale">
-          <TestimonialSpotlight id="awele-godbless" theme="light" />
+          <TestimonialSpotlight id="ijeoma" theme="light" />
         </AnimateOnScroll>
       </section>
 
@@ -532,36 +545,96 @@ export default function AboutPage() {
             </div>
           </div>
 
-          {/* Formal Certifications */}
+          {/* Certifications & Specialised Training */}
           <div className="flex flex-col gap-3">
             <p
               className="font-cinzel text-xs tracking-widest uppercase"
               style={{ color: "var(--muted-foreground)" }}
             >
-              Formal Certifications &amp; Training
+              Certifications &amp; Specialised Training
             </p>
             <div className="flex flex-col gap-4">
               {certifications.map((cert, i) => (
                 <AnimateOnScroll key={`${cert.title}-${i}`} animation="up" delay={i * 80}>
-                <div
-                  className="flex gap-4 items-start p-6 border border-border hover:border-primary/20 transition-colors duration-200"
-                >
-                  <CheckCircle2
-                    className="w-4 h-4 shrink-0 mt-0.5"
-                    style={{ color: "var(--gold)" }}
-                  />
-                  <div className="flex flex-col gap-1">
-                    <p className="font-cinzel text-xs tracking-wider uppercase text-foreground/90">
-                      {cert.title}
-                    </p>
-                    <p className="font-sans text-[17px] leading-relaxed text-muted-foreground">
-                      {cert.detail}
-                    </p>
+                  <div className="flex gap-4 items-start p-6 border border-border hover:border-primary/20 transition-colors duration-200">
+                    <CheckCircle2 className="w-4 h-4 shrink-0 mt-0.5" style={{ color: "var(--gold)" }} />
+                    <div className="flex flex-col gap-1">
+                      <p className="font-cinzel text-xs tracking-wider uppercase text-foreground/90">
+                        {cert.title}
+                      </p>
+                      {cert.detail && (
+                        <p className="font-sans text-[17px] leading-relaxed text-muted-foreground">
+                          {cert.detail}
+                        </p>
+                      )}
+                    </div>
                   </div>
-                </div>
                 </AnimateOnScroll>
               ))}
             </div>
+          </div>
+
+          {/* Leadership & Formation Development */}
+          <div className="flex flex-col gap-3">
+            <p
+              className="font-cinzel text-xs tracking-widest uppercase"
+              style={{ color: "var(--muted-foreground)" }}
+            >
+              Leadership &amp; Formation Development
+            </p>
+            <div className="flex flex-col gap-4">
+              {leadershipFormation.map((item, i) => (
+                <AnimateOnScroll key={`${item.title}-${i}`} animation="up" delay={i * 80}>
+                  <div className="flex gap-4 items-start p-6 border border-border hover:border-primary/20 transition-colors duration-200">
+                    <CheckCircle2 className="w-4 h-4 shrink-0 mt-0.5" style={{ color: "var(--gold)" }} />
+                    <div className="flex flex-col gap-1">
+                      <p className="font-cinzel text-xs tracking-wider uppercase text-foreground/90">
+                        {item.title}
+                      </p>
+                      <p className="font-sans text-sm italic text-muted-foreground">
+                        {item.institution}
+                      </p>
+                      <p className="font-sans text-[17px] leading-relaxed text-muted-foreground">
+                        {item.detail}
+                      </p>
+                    </div>
+                  </div>
+                </AnimateOnScroll>
+              ))}
+            </div>
+          </div>
+
+          {/* Professional Approach */}
+          <div className="flex flex-col gap-3">
+            <p
+              className="font-cinzel text-xs tracking-widest uppercase"
+              style={{ color: "var(--muted-foreground)" }}
+            >
+              Professional Approach
+            </p>
+            <p className="font-sans text-[17px] leading-relaxed text-muted-foreground">
+              Lady Cyd&apos;s work integrates family systems perspectives, trauma-informed coaching
+              principles, root-cause analysis, biblical wisdom and leadership formation to support
+              personal transformation, healthier family systems and intentional generational
+              legacy.
+            </p>
+          </div>
+
+          {/* Professional Scope */}
+          <div
+            className="flex flex-col gap-2 p-6 border-l-4"
+            style={{ borderLeftColor: "var(--primary)", background: "var(--secondary)" }}
+          >
+            <p className="font-cinzel text-xs tracking-widest uppercase" style={{ color: "var(--primary)" }}>
+              Professional Scope
+            </p>
+            <p className="font-sans text-[17px] leading-relaxed text-muted-foreground">
+              Lady Cyd provides coaching and educational services.
+            </p>
+            <p className="font-sans text-[17px] leading-relaxed text-muted-foreground">
+              These services do not replace psychotherapy, clinical mental health treatment or
+              medical care.
+            </p>
           </div>
         </div>
       </section>

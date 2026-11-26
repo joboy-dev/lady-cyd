@@ -194,7 +194,7 @@ export default function CoachingPage() {
       <section className="section-padding bg-background">
         <AnimateOnScroll animation="up" className="max-w-2xl mx-auto flex flex-col gap-6">
           <p className="font-great-vibes text-4xl sm:text-5xl" style={{ color: "var(--primary)" }}>
-            My Grits &amp; Graceful Greatness,
+            My Grit &amp; Graceful Greatness,
           </p>
           {letter.map((line) => (
             <p
